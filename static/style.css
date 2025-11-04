@@ -1,0 +1,166 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0b1120;
+  color: #fff;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background: #2196f3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 0 15px rgba(33,150,243,0.7);
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #bbb;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu li a.active,
+.menu li a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px rgba(45,180,245,0.7);
+}
+
+/* Layout */
+.main {
+  display: flex;
+  gap: 30px;
+}
+
+.left-panel, .right-panel {
+  flex: 1;
+}
+
+/* Neon Cards */
+.card, .mini-card, .big-card, .chart {
+  background: #121a2f;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid rgba(45,180,245,0.4);
+  box-shadow: 0 0 5px rgba(45,180,245,0.3), 0 0 20px rgba(41,209,157,0.2);
+  transition: 0.3s;
+}
+
+.card:hover, .mini-card:hover, .big-card:hover, .chart:hover {
+  box-shadow: 0 0 20px rgba(45,180,245,0.8), 0 0 40px rgba(41,209,157,0.6);
+}
+
+/* Input Card */
+.input-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-card input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(45,180,245,0.4);
+  background: #0d1425;
+  color: white;
+  box-shadow: inset 0 0 8px rgba(45,180,245,0.2);
+}
+
+.input-card button {
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  color: #fff;
+  background: linear-gradient(to right, #2db4f5, #29d19d);
+  cursor: pointer;
+  box-shadow: 0 0 5px rgba(45,180,245,0.6), 0 0 20px rgba(41,209,157,0.4);
+  transition: 0.3s;
+}
+
+.input-card button:hover {
+  box-shadow: 0 0 5px rgba(45,180,245,1), 0 0 20px rgba(41,209,157,0.9);
+}
+
+.yesterday {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #ccc;
+}
+
+/* Mini Cards */
+.bottom-cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.mini-card h3 {
+  margin: 5px 0 0;
+}
+
+/* Prediction Results */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.big-card h3 {
+  font-size: 32px;
+  margin-top: 10px;
+}
+
+.big-card span {
+  font-size: 18px;
+}
+
+/* Trends */
+.trends {
+  margin-top: 20px;
+}
+
+.charts {
+  display: flex;
+  gap: 20px;
+  margin: 15px 0;
+}
+
+.chart canvas {
+  width: 100%;
+  height: 150px;
+}
+
+.trend-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
