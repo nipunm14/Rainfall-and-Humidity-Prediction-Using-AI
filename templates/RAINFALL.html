@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Prediction Dashboard</title>
+  <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+  <div class="dashboard">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">AI</div>
+      <ul class="menu">
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#" class="active">Predict</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Humidity</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main">
+      <!-- Left Side - Today's Weather -->
+      <div class="left-panel">
+        <h2>Today's Weather</h2>
+        <div class="card input-card">
+          <label>Temperature (°C)</label>
+          <input type="number" id="temp" placeholder="Enter temperature">
+
+          <label>Humidity (%)</label>
+          <input type="number" id="humidity" placeholder="Enter humidity">
+
+          <!-- <p class="yesterday">Yesterday's Rainfall <span id="rain">75</span></p> -->
+
+          <button id="predictBtn">Predict</button>
+        </div>
+
+        <div class="trend-info">
+            <p>Temperature <span id="todayTemp">°C</span></p>
+            <p>Wind Speed: <span id="todayWind">km/h</span></p>
+            <p>Weather Code: <span id="todayWeatherCode"></span></p>
+
+          </div>
+
+        <!-- <div class="bottom-cards">
+          <div class="mini-card">
+            <p>Yesterday’s Rainfall</p>
+            <h3>75 <span>mm</span></h3>
+          </div>
+          <div class="mini-card">
+            <p>Temperature</p>
+            <h3>30 <span>°C</span></h3>
+          </div>
+        </div> -->
+      </div>
+
+      <!-- Right Side - Prediction Results -->
+      <div class="right-panel">
+        <h2>Prediction Results</h2>
+        <div class="cards">
+          <div class="big-card">
+            <p>Rainfall Forecast <small>(Tomorrow)</small></p>
+            <h3 id="outputRainfall">-- <span>mm</span></h3>
+          </div>
+          <div class="big-card">
+            <p>Humidity Forecast</p>
+            <h3 id="outputHumidity">-- <span>%</span></h3>
+          </div>
+        </div>
+
+        <!-- Trends -->
+        <div class="trends">
+          <h3>Trends</h3>
+          <div class="charts">
+            <div class="chart">
+              <p>Next 7 Days Rainfall Forecast</p>
+              <canvas id="rainfallChart"></canvas>
+            </div>
+            <div class="chart">
+              <p>Next 7 Days Humidity Forecast</p>
+              <canvas id="humidityChart"></canvas>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="{{url_for('static',filename='script.js')}}"></script>
+</body>
+</html>
